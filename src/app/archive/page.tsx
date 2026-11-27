@@ -3,7 +3,7 @@ import { ArrowIcon } from "@/components/SiteShell";
 import { featuredProjects } from "@/lib/portfolio-data";
 
 export const metadata = {
-  title: "Project Archive — Ram",
+  title: "Project Archive — JANAKIRAM BADDULA",
   description: "An archive of selected digital projects and experiments.",
 };
 
@@ -14,7 +14,7 @@ export default function ArchivePage() {
       <header className="archive-header">
         <Link className="archive-back" href="/">
           <ArrowIcon />
-          <span>Ram</span>
+          <span>JANAKIRAM BADDULA</span>
         </Link>
         <h1 id="archive-content" tabIndex={-1}>All Projects</h1>
       </header>
@@ -50,11 +50,6 @@ export default function ArchivePage() {
           </tbody>
         </table>
       </div>
-      <footer className="archive-footer">
-        Independent design study inspired by{" "}
-        <a href="https://brittanychiang.com/" target="_blank" rel="noreferrer noopener">Brittany Chiang</a>.
-        Project artwork is original.
-      </footer>
     </main>
   );
 }

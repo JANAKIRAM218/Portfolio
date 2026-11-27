@@ -9,8 +9,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Ram — Frontend Engineer",
-  description: "An independent portfolio design study inspired by Brittany Chiang’s portfolio.",
+  title: "JANAKIRAM BADDULA — AI/ML Engineer (RAG & LLM Systems) | Full-Stack Developer",
 };
 
 export const viewport: Viewport = {

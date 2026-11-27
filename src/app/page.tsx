@@ -4,7 +4,7 @@ import { motion, useReducedMotion } from "framer-motion";
 import Artwork from "@/components/Artwork";
 import ProofOfWorkSection from "@/components/ProofOfWorkSection";
 import SiteShell, { ArrowIcon } from "@/components/SiteShell";
-import { about, education, experiences, featuredProjects, portfolio } from "@/lib/portfolio-data";
+import { about, education, experiences, featuredProjects } from "@/lib/portfolio-data";
 
 function SectionHeading({ children }: { children: string }) {
   return (
@@ -76,7 +76,7 @@ function EducationSection() {
       </ol>
       <a
         className="text-link resume-link"
-        href="/resume.docx"
+        href="https://docs.google.com/document/d/1WsQ094T8i_M6DgQkzDClhAJS9R2woiFY/edit?usp=sharing&ouid=117186758166197760608&rtpof=true&sd=true"
         target="_blank"
         rel="noreferrer noopener"
         aria-label="View Full Résumé ↗"
@@ -130,29 +130,7 @@ function ContactSection() {
   return (
     <section id="contact" className="content-section contact-section" aria-label="Contact">
       <SectionHeading>Contact</SectionHeading>
-      <p className="contact-copy">
-        Have a project, question, or interesting idea? I’m always happy to hear from people who care about making useful things for the web.
-      </p>
-      <a className="text-link" href={`mailto:${portfolio.email}`}>
-        <span>{portfolio.email}</span><ArrowIcon />
-      </a>
     </section>
-  );
-}
-
-function PortfolioFooter() {
-  return (
-    <footer className="site-footer">
-      <p>
-        This independent design study is visually inspired by{" "}
-        <a href="https://brittanychiang.com/" target="_blank" rel="noreferrer noopener">Brittany Chiang’s portfolio</a>.
-        The project artwork on this page is original.
-      </p>
-      <p>
-        Built with Next.js, Tailwind CSS, and Framer Motion.{" "}
-        <a href="https://github.com/bchiang7/v4" target="_blank" rel="noreferrer noopener">Reference project</a>.
-      </p>
-    </footer>
   );
 }
 
@@ -181,7 +159,6 @@ export default function Home() {
       <ProjectsSection />
       <ProofOfWorkSection />
       <ContactSection />
-      <PortfolioFooter />
     </SiteShell>
   );
 }

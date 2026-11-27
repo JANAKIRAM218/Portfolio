@@ -9,9 +9,7 @@ import { portfolio, socialLinks } from "@/lib/portfolio-data";
 const navigation = [
   ["about", "About"],
   ["experience", "Experience"],
-  ["education", "Education"],
   ["projects", "Projects"],
-  ["proof-of-work", "Proof of Work"],
 ];
 
 function SocialGlyph({ name }: { name: string }) {

@@ -39,15 +39,14 @@ export type Writing = {
 };
 
 export const portfolio = {
-  name: "Ram",
-  role: "Frontend Engineer",
+  name: "JANAKIRAM BADDULA",
+  role: "AI/ML Engineer (RAG & LLM Systems) | Full-Stack Developer",
   introduction: "I build considered, accessible interfaces and useful digital experiences for the web.",
-  email: "hello@example.com",
 };
 
 export const socialLinks: SocialLink[] = [
   { label: "GitHub", href: "https://github.com/JANAKIRAM218", icon: "github" },
-  { label: "LinkedIn", href: "https://www.linkedin.com/", icon: "linkedin" },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/baddula-janakiram-7b436b321", icon: "linkedin" },
   { label: "CodePen", href: "https://codepen.io/", icon: "codepen" },
   { label: "Instagram", href: "https://www.instagram.com/", icon: "instagram" },
   { label: "Goodreads", href: "https://www.goodreads.com/", icon: "goodreads" },
